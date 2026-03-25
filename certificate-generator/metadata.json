@@ -1,0 +1,5 @@
+{
+  "name": "Certificate Generator",
+  "description": "A responsive, animated certificate template using React, Tailwind, and Framer Motion.",
+  "requestFramePermissions": []
+}

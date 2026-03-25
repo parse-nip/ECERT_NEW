@@ -1,0 +1,21 @@
+{
+  "name": "ecerts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "batch-certs": "bun run scripts/batch-certs-from-csv.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1013.0",
+    "@aws-sdk/s3-request-presigner": "^3.1013.0",
+    "@govtechsg/document-store-ethers-v6": "^4.1.0",
+    "@govtechsg/open-attestation": "^6.9.7",
+    "ethers": "6"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.23",
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
